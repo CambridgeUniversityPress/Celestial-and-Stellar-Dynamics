@@ -22,16 +22,10 @@ and new explorations rather than being frozen into print.
 
 ## Software Requirements
 
-All notebooks were developed in Python 3 using the [Anaconda Python distribution](https://www.anaconda.com). 
+All notebooks were developed in Python 3.  We have verified these notebooks using the `Anaconda` and [miniforge3](https://conda-forge.org/) distributions.  Original development
+was on `Anaconda`, but we migrated to `miniforge3` with later books in the series.
 
-Required packages are `numpy`, `scipy`, `pandas`, `matplotlib`, `pathlib` and `astropy`, all part of Anaconda. 
-
-LaTeX is required for math symbols in the notebooks.
-
-**Note**: Please update
-matplotlib to later than version 3.8 as the contour routines changed significantly compared to previous
-versions and we made use of some low-level features that required changes to the code that are not 
-backwards compatible with older versions.
+Required packages are `numpy`, `scipy`, `pandas`, `matplotlib`, `pathlib` and `astropy`. `LaTeX` is required for math symbols in the notebooks.
 
 ### Optional Packages
 
